@@ -1,0 +1,42 @@
+# Voice-Based Multilingual News Summarization and Delivery
+# Requirements File
+
+# Core Dependencies
+aiohttp==3.9.0
+python-dateutil==2.8.2
+
+# News Scraping
+newspaper3k==0.2.8
+feedparser==6.0.10
+requests==2.31.0
+lxml_html_clean
+
+
+# AI and NLP
+torch>=1.9.0
+transformers>=4.21.0
+tokenizers>=0.13.0
+nltk==3.8.1
+
+# Translation
+googletrans==4.0.0rc1
+
+# Text-to-Speech
+gtts==2.4.0
+pydub==0.25.1
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Database (Optional)
+SQLAlchemy==2.0.21
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+
+# Development Dependencies (Optional)
+# pytest==7.4.2
+# black==23.7.0
+# flake8==6.0.0

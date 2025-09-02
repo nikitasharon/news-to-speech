@@ -1,0 +1,56 @@
+{
+  "rss_feeds": [
+    "http://feeds.bbci.co.uk/news/world/rss.xml",
+    "http://rss.cnn.com/rss/edition.rss",
+    "https://feeds.npr.org/1001/rss.xml",
+    "https://feeds.reuters.com/reuters/topNews",
+    "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "https://feeds.washingtonpost.com/rss/world",
+    "https://feeds.skynews.com/feeds/rss/world.xml"
+  ],
+  "summarization": {
+    "model_name": "facebook/bart-large-cnn",
+    "max_length": 150,
+    "min_length": 50,
+    "device": "auto"
+  },
+  "translation": {
+    "target_languages": ["hi", "fr", "de", "es"],
+    "service": "googletrans",
+    "cache_dir": "cache/translations",
+    "language_voices": {}
+  },
+  "tts": {
+    "service": "gtts",
+    "output_format": "mp3",
+    "output_dir": "output/audio",
+    "speed": 1.0,
+    "language_voices": {
+      "hi": "hindi_female",
+      "fr": "french_female",
+      "de": "german_female",
+      "es": "spanish_female"
+    }
+  },
+  "web": {
+    "host": "127.0.0.1",
+    "port": 5000,
+    "debug": true,
+    "secret_key": "your-secret-key-change-this-in-production"
+  },
+  "database": {
+    "enabled": false,
+    "connection_string": "postgresql://username:password@localhost:5432/voice_news",
+    "debug": false
+  },
+  "output": {
+    "audio_directory": "output/audio",
+    "summaries_directory": "output/summaries"
+  },
+  "system": {
+    "cleanup_interval_hours": 24,
+    "max_audio_age_hours": 72,
+    "log_level": "INFO",
+    "concurrent_articles": 5
+  }
+}

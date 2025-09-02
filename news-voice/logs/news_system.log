@@ -1,0 +1,549 @@
+2025-09-02 21:38:16,180 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-02 21:38:16,180 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-02 21:38:16,181 - modules.summarizer - INFO - Using device: auto
+2025-09-02 21:38:16,181 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-02 21:38:16,181 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-02 21:38:16,181 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-02 21:38:16,182 - modules.ttsengine - INFO - Output format: mp3
+2025-09-02 21:38:16,182 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-02 21:38:16,186 - modules.webserver - INFO - Web server initialized
+2025-09-02 21:38:16,186 - __main__ - INFO - Starting news processing cycle...
+2025-09-02 21:38:16,186 - __main__ - INFO - Scraping news articles...
+2025-09-02 21:38:16,186 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-02 21:38:16,186 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-02 21:38:19,606 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-02 21:38:20,009 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-02 21:38:20,009 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-02 21:38:20,009 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-02 21:38:20,010 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-02 21:38:20,010 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-02 21:38:20,038 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-02 21:38:20,038 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-02 21:38:20,038 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-02 21:38:20,038 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-02 21:38:20,125 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-02 21:38:20,368 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-02 21:38:26,286 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5525607/sudan-mudslide after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:26,552 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/the-questions-raised-by-alleged-gps-jamming-of-eu-chiefs-flight-13423634 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:26,552 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cr4e4ngvvnro?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:26,552 - modules.newsscraper - WARNING - Insufficient content for article: Russia's Putin hails 'unprecedented' ties with China at talks in Beijing
+2025-09-02 21:38:27,190 - modules.newsscraper - ERROR - Failed to extract content from https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:27,190 - modules.newsscraper - WARNING - Insufficient content for article: Trump pleads not guilty to 34 felony counts
+2025-09-02 21:38:28,330 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/afghanistan-earthquake.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:33,338 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5525647/a-california-judge-rules-that-trumps-deployment-of-the-guard-to-la-was-illegal after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:33,993 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c78z2p6gg1zo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:34,055 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/french-actor-gerard-depardieu-to-face-trial-over-alleged-rape-and-sexual-assault-of-fellow-actor-13423738 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:34,413 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:35,599 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/china-putin-xi.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:40,468 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/sections/shots-health-news/2025/09/02/nx-s1-5522371/alzheimers-risk-apoe4-genes-scientists-treatment-advocacy after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:41,340 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cpqvqeg3nz5o?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:41,340 - modules.newsscraper - WARNING - Insufficient content for article: Aerial search for survivors after Afghan quake kills 800 people
+2025-09-02 21:38:41,434 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/how-delivery-drivers-death-fuelled-deadly-protests-in-indonesia-13423533 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:41,903 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/collections/intl-trump-040223/ after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:41,903 - modules.newsscraper - WARNING - Insufficient content for article: What to know about the Trump indictment on the eve of his court appearance
+2025-09-02 21:38:43,021 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/indonesia-jakarta-protests-economy.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:47,781 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5521384/energy-report-scientists-climate-change after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:48,593 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/afghanistan-earthquake-kills-hundreds-and-destroys-villages-all-we-know-so-far-13422896 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:48,718 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c2060er4062o?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:48,718 - modules.newsscraper - WARNING - Insufficient content for article: Burkina Faso's parliament votes to outlaw homosexual acts
+2025-09-02 21:38:49,355 - modules.newsscraper - ERROR - Failed to extract content from https://cnn.it/411KYN7 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:49,356 - modules.newsscraper - WARNING - Insufficient content for article: READ: Trump indictment related to hush money payment
+2025-09-02 21:38:50,505 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/americas/jair-bolsonaro-brazil-coup-trial.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:54,902 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5464951/kraft-heinz-split-breakup after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:55,869 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/more-than-1000-feared-dead-in-sudan-landslide-rebel-group-says-13423455 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:55,869 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c5ylyd9lkkqo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:56,867 - modules.newsscraper - ERROR - Failed to extract content from https://edition.cnn.com/webview/europe/live-news/russia-ukraine-war-news-04-03-23/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:38:56,867 - modules.newsscraper - WARNING - Insufficient content for article: Russian authorities detain suspect over St. Petersburg cafe blast
+2025-09-02 21:38:57,892 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/europe/ukraine-weapons-security.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:02,384 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/g-s1-86612/up-first-newsletter-congress-returns-government-shutdown-brazil-jair-bolsonaro-trial-afghanistan-earthquake after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:02,992 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c0l6lw6je7lo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:03,336 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/belgium-announces-it-will-recognise-palestinian-state-13423469 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:04,206 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/videos/world/2023/04/02/russian-military-blogger-vladlen-tatarsky-killed-cafe-explosion-chance-vpx.cnn after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:05,124 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/africa/sudan-landslide.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:09,536 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/sections/goats-and-soda/2025/09/02/g-s1-86303/mpox-outbreak-africa after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:10,112 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c5ykyewrerpo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:10,112 - modules.newsscraper - WARNING - Insufficient content for article: Germany's far-right AfD suffers series of candidate deaths ahead of local vote
+2025-09-02 21:39:10,424 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/nestle-fires-ceo-after-undisclosed-romantic-relationship-with-employee-13423491 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:11,282 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/collections/intl-ukraine-030423/ after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:11,282 - modules.newsscraper - WARNING - Insufficient content for article: Wall Street Journal reporter Evan Gershkovich appeals against arrest, Russian state media says
+2025-09-02 21:39:12,576 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/01/world/asia/china-parade-putin-kim.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:16,652 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5522234/china-80th-anniversary-wwii-battle-legacy after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:17,219 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cdj2jygzzk9o?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:17,219 - modules.newsscraper - WARNING - Insufficient content for article: Hundreds killed in Sudan landslide, UN  says
+2025-09-02 21:39:17,719 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/police-search-area-in-case-of-boy-presumed-dead-in-donabate-county-dublin-13423609 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:18,798 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/2023/04/03/politics/chinese-spy-balloon/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:19,998 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/pakistan-india-floods.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:23,687 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5520615/bolsonaro-trial-brazil-coup-trump after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:24,668 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c4gzgq9n8xjo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:24,839 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/russia-responds-to-gps-jamming-accusations-but-such-instances-are-expected-to-escalate-13423288 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:26,100 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/2023/04/04/asia/tsai-ing-wen-taiwan-mccarthy-meeting-analysis-intl-hnk/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:27,004 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/kim-north-korea-train.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:30,908 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5497243/how-one-canadians-misplaced-signature-caused-a-diplomatic-incident-at-the-end-of-wwii after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:31,720 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c5yeyg5n08jo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:31,720 - modules.newsscraper - WARNING - Insufficient content for article: Eight-hour traffic jams in Delhi suburb as rains wreak havoc
+2025-09-02 21:39:32,031 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/chinese-russian-and-indian-leaders-seek-to-show-unity-and-push-for-new-world-order-in-beijing-meeting-13423244 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:32,404 - modules.newsscraper - INFO - Successfully scraped 10 articles from https://feeds.npr.org/1001/rss.xml
+2025-09-02 21:39:33,478 - modules.newsscraper - INFO - Successfully scraped 7 articles from https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-02 21:39:33,525 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/videos/world/2023/04/03/soldiers-russia-ukraine-war-david-mckenzie-pkg-ovn-intl-ldn-vpx.cnn after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:34,212 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/americas/maduro-trump-venezuela-war.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:38,825 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/ceqyq7r8703o?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:40,575 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/2023/04/03/world/artemis-2-astronaut-crew-scn/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:41,446 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/europe/belgium-palestinian-state.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:46,295 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cm2v2w8m88no?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:47,926 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:48,627 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/americas/jair-bolsonaro-coup-trial-what-to-know.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:53,479 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cn020wrnw78o?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:54,971 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/videos/world/2023/04/03/finland-prime-minister-sanna-marin-concedes-election-right-wing-party-wins-ovn-intl-ldn-vpx.cnn after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:39:55,970 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/europe/gerard-depardieu-rape-accusations-trial.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:40:00,960 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/clyr1qr529xo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:40:02,177 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/2023/04/04/investing/british-pound-currency-dollar/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:40:03,406 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/climate/amazon-brazil-drought-rain-deforestation.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:40:03,406 - modules.newsscraper - WARNING - Insufficient content for article: Poor Amazon Rains Linked to Brazil Deforestation
+2025-09-02 21:40:08,418 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cm2vm2r6dzdo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:40:09,667 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:40:10,940 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/climate/climate-science-report-energy-department.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:14,949 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-02 21:42:14,950 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-02 21:42:14,950 - modules.summarizer - INFO - Using device: auto
+2025-09-02 21:42:14,950 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-02 21:42:14,950 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-02 21:42:14,951 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-02 21:42:14,951 - modules.ttsengine - INFO - Output format: mp3
+2025-09-02 21:42:14,951 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-02 21:42:14,954 - modules.webserver - INFO - Web server initialized
+2025-09-02 21:42:14,954 - __main__ - INFO - Starting news processing cycle...
+2025-09-02 21:42:14,954 - __main__ - INFO - Scraping news articles...
+2025-09-02 21:42:14,955 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-02 21:42:14,955 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-02 21:42:17,981 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-02 21:42:18,368 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-02 21:42:18,369 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-02 21:42:18,369 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-02 21:42:18,369 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-02 21:42:18,369 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-02 21:42:18,395 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-02 21:42:18,395 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-02 21:42:18,396 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-02 21:42:18,396 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-02 21:42:18,483 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-02 21:42:19,101 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-02 21:42:24,731 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/afghanistan-earthquake.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:24,731 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5525607/sudan-mudslide after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:25,012 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/the-questions-raised-by-alleged-gps-jamming-of-eu-chiefs-flight-13423634 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:25,012 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cr4e4ngvvnro?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:25,012 - modules.newsscraper - WARNING - Insufficient content for article: Russia's Putin hails 'unprecedented' ties with China at talks in Beijing
+2025-09-02 21:42:25,183 - modules.newsscraper - ERROR - Failed to extract content from https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:25,183 - modules.newsscraper - WARNING - Insufficient content for article: Trump pleads not guilty to 34 felony counts
+2025-09-02 21:42:31,839 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/china-putin-xi.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:31,978 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5525647/a-california-judge-rules-that-trumps-deployment-of-the-guard-to-la-was-illegal after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:32,291 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/french-actor-gerard-depardieu-to-face-trial-over-alleged-rape-and-sexual-assault-of-fellow-actor-13423738 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:32,399 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/c78z2p6gg1zo?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:32,523 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:38,913 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/indonesia-jakarta-protests-economy.html after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:39,177 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/sections/shots-health-news/2025/09/02/nx-s1-5522371/alzheimers-risk-apoe4-genes-scientists-treatment-advocacy after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:39,488 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/how-delivery-drivers-death-fuelled-deadly-protests-in-indonesia-13423533 after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:39,676 - modules.newsscraper - ERROR - Failed to extract content from https://www.cnn.com/collections/intl-trump-040223/ after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:39,676 - modules.newsscraper - WARNING - Insufficient content for article: What to know about the Trump indictment on the eve of his court appearance
+2025-09-02 21:42:39,737 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cpqvqeg3nz5o?at_medium=RSS&at_campaign=rss after 3 retries: 'Article' object has no attribute 'set_timeout'
+2025-09-02 21:42:39,738 - modules.newsscraper - WARNING - Insufficient content for article: Aerial search for survivors after Afghan quake kills 800 people
+2025-09-02 21:44:01,021 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-02 21:44:01,021 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-02 21:44:01,021 - modules.summarizer - INFO - Using device: auto
+2025-09-02 21:44:01,022 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-02 21:44:01,022 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-02 21:44:01,022 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-02 21:44:01,022 - modules.ttsengine - INFO - Output format: mp3
+2025-09-02 21:44:01,022 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-02 21:44:01,025 - modules.webserver - INFO - Web server initialized
+2025-09-02 21:44:01,026 - __main__ - INFO - Starting news processing cycle...
+2025-09-02 21:44:01,026 - __main__ - INFO - Scraping news articles...
+2025-09-02 21:44:01,026 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-02 21:44:01,026 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-02 21:44:04,268 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-02 21:44:04,651 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-02 21:44:04,652 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-02 21:44:04,652 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-02 21:44:04,652 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-02 21:44:04,652 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-02 21:44:04,678 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-02 21:44:04,678 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-02 21:44:04,678 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-02 21:44:04,679 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-02 21:44:04,757 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-02 21:44:04,842 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-02 21:44:11,018 - modules.newsscraper - ERROR - Failed to extract content from https://www.npr.org/2025/09/02/nx-s1-5525607/sudan-mudslide after 3 retries: Article.download() got an unexpected keyword argument 'timeout'
+2025-09-02 21:44:11,268 - modules.newsscraper - ERROR - Failed to extract content from https://www.bbc.com/news/articles/cr4e4ngvvnro?at_medium=RSS&at_campaign=rss after 3 retries: Article.download() got an unexpected keyword argument 'timeout'
+2025-09-02 21:44:11,268 - modules.newsscraper - WARNING - Insufficient content for article: Russia's Putin hails 'unprecedented' ties with China at talks in Beijing
+2025-09-02 21:44:11,268 - modules.newsscraper - ERROR - Failed to extract content from https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html after 3 retries: Article.download() got an unexpected keyword argument 'timeout'
+2025-09-02 21:44:11,268 - modules.newsscraper - WARNING - Insufficient content for article: Trump pleads not guilty to 34 felony counts
+2025-09-02 21:44:11,269 - modules.newsscraper - ERROR - Failed to extract content from https://news.sky.com/story/the-questions-raised-by-alleged-gps-jamming-of-eu-chiefs-flight-13423634 after 3 retries: Article.download() got an unexpected keyword argument 'timeout'
+2025-09-02 21:44:13,335 - modules.newsscraper - ERROR - Failed to extract content from https://www.nytimes.com/2025/09/02/world/asia/afghanistan-earthquake.html after 3 retries: Article.download() got an unexpected keyword argument 'timeout'
+2025-09-02 21:44:58,735 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-02 21:44:58,735 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-02 21:44:58,735 - modules.summarizer - INFO - Using device: auto
+2025-09-02 21:44:58,735 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-02 21:44:58,736 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-02 21:44:58,736 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-02 21:44:58,736 - modules.ttsengine - INFO - Output format: mp3
+2025-09-02 21:44:58,736 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-02 21:44:58,740 - modules.webserver - INFO - Web server initialized
+2025-09-02 21:44:58,740 - __main__ - INFO - Starting news processing cycle...
+2025-09-02 21:44:58,740 - __main__ - INFO - Scraping news articles...
+2025-09-02 21:44:58,740 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-02 21:44:58,740 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-02 21:45:02,130 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-02 21:45:02,520 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-02 21:45:02,520 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-02 21:45:02,521 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-02 21:45:02,521 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-02 21:45:02,521 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-02 21:45:02,549 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-02 21:45:02,549 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-02 21:45:02,549 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-02 21:45:02,549 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-02 21:45:02,629 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-02 21:45:02,828 - modules.newsscraper - WARNING - Article extraction failed for https://www.nytimes.com/2025/09/02/world/asia/afghanistan-earthquake.html: You must `download()` an article first!
+2025-09-02 21:45:02,835 - modules.newsscraper - WARNING - Article extraction failed for https://www.npr.org/2025/09/02/nx-s1-5525607/sudan-mudslide: You must `download()` an article first!
+2025-09-02 21:45:02,850 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-02 21:45:02,956 - modules.newsscraper - WARNING - Article extraction failed for https://news.sky.com/story/the-questions-raised-by-alleged-gps-jamming-of-eu-chiefs-flight-13423634: You must `download()` an article first!
+2025-09-02 21:45:03,387 - modules.newsscraper - WARNING - Article extraction failed for https://www.bbc.com/news/articles/cr4e4ngvvnro?at_medium=RSS&at_campaign=rss: You must `download()` an article first!
+2025-09-02 21:45:03,388 - modules.newsscraper - WARNING - Insufficient content for article: Russia's Putin hails 'unprecedented' ties with China at talks in Beijing
+2025-09-02 21:45:03,459 - modules.newsscraper - WARNING - Article extraction failed for https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html: You must `download()` an article first!
+2025-09-02 21:45:03,459 - modules.newsscraper - WARNING - Insufficient content for article: Trump pleads not guilty to 34 felony counts
+2025-09-02 21:45:03,875 - modules.newsscraper - WARNING - Article extraction failed for https://www.nytimes.com/2025/09/02/world/asia/china-putin-xi.html: You must `download()` an article first!
+2025-09-02 21:45:04,141 - modules.newsscraper - WARNING - Article extraction failed for https://www.npr.org/2025/09/02/nx-s1-5525647/a-california-judge-rules-that-trumps-deployment-of-the-guard-to-la-was-illegal: You must `download()` an article first!
+2025-09-02 21:45:04,390 - modules.newsscraper - WARNING - Article extraction failed for https://news.sky.com/story/french-actor-gerard-depardieu-to-face-trial-over-alleged-rape-and-sexual-assault-of-fellow-actor-13423738: You must `download()` an article first!
+2025-09-02 21:45:04,437 - modules.newsscraper - WARNING - Article extraction failed for https://www.bbc.com/news/articles/c78z2p6gg1zo?at_medium=RSS&at_campaign=rss: You must `download()` an article first!
+2025-09-02 21:45:04,715 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn: You must `download()` an article first!
+2025-09-02 21:45:05,088 - modules.newsscraper - WARNING - Article extraction failed for https://www.nytimes.com/2025/09/02/world/asia/indonesia-jakarta-protests-economy.html: You must `download()` an article first!
+2025-09-02 21:45:05,259 - modules.newsscraper - WARNING - Article extraction failed for https://www.npr.org/sections/shots-health-news/2025/09/02/nx-s1-5522371/alzheimers-risk-apoe4-genes-scientists-treatment-advocacy: You must `download()` an article first!
+2025-09-02 21:45:05,429 - modules.newsscraper - WARNING - Article extraction failed for https://news.sky.com/story/how-delivery-drivers-death-fuelled-deadly-protests-in-indonesia-13423533: You must `download()` an article first!
+2025-09-02 21:45:05,739 - modules.newsscraper - WARNING - Article extraction failed for https://www.bbc.com/news/articles/cpqvqeg3nz5o?at_medium=RSS&at_campaign=rss: You must `download()` an article first!
+2025-09-02 21:45:05,739 - modules.newsscraper - WARNING - Insufficient content for article: Aerial search for survivors after Afghan quake kills 800 people
+2025-09-02 21:45:05,816 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-trump-040223/: You must `download()` an article first!
+2025-09-02 21:45:05,816 - modules.newsscraper - WARNING - Insufficient content for article: What to know about the Trump indictment on the eve of his court appearance
+2025-09-02 21:45:06,280 - modules.newsscraper - WARNING - Article extraction failed for https://www.npr.org/2025/09/02/nx-s1-5521384/energy-report-scientists-climate-change: You must `download()` an article first!
+2025-09-02 21:45:06,449 - modules.newsscraper - WARNING - Article extraction failed for https://www.nytimes.com/2025/09/02/world/americas/jair-bolsonaro-brazil-coup-trial.html: You must `download()` an article first!
+2025-09-02 21:45:06,868 - modules.newsscraper - WARNING - Article extraction failed for https://news.sky.com/story/afghanistan-earthquake-kills-hundreds-and-destroys-villages-all-we-know-so-far-13422896: You must `download()` an article first!
+2025-09-02 21:45:07,024 - modules.newsscraper - WARNING - Article extraction failed for https://www.bbc.com/news/articles/c2060er4062o?at_medium=RSS&at_campaign=rss: You must `download()` an article first!
+2025-09-02 21:45:07,024 - modules.newsscraper - WARNING - Insufficient content for article: Burkina Faso's parliament votes to outlaw homosexual acts
+2025-09-02 21:45:07,024 - modules.newsscraper - WARNING - Article extraction failed for https://cnn.it/411KYN7: You must `download()` an article first!
+2025-09-02 21:45:07,025 - modules.newsscraper - WARNING - Insufficient content for article: READ: Trump indictment related to hush money payment
+2025-09-02 21:45:07,488 - modules.newsscraper - WARNING - Article extraction failed for https://www.nytimes.com/2025/09/02/world/europe/ukraine-weapons-security.html: You must `download()` an article first!
+2025-09-02 21:45:07,628 - modules.newsscraper - WARNING - Article extraction failed for https://www.npr.org/2025/09/02/nx-s1-5464951/kraft-heinz-split-breakup: You must `download()` an article first!
+2025-09-02 21:45:08,172 - modules.newsscraper - WARNING - Article extraction failed for https://edition.cnn.com/webview/europe/live-news/russia-ukraine-war-news-04-03-23/index.html: You must `download()` an article first!
+2025-09-02 21:45:08,172 - modules.newsscraper - WARNING - Insufficient content for article: Russian authorities detain suspect over St. Petersburg cafe blast
+2025-09-02 21:45:08,266 - modules.newsscraper - WARNING - Article extraction failed for https://news.sky.com/story/more-than-1000-feared-dead-in-sudan-landslide-rebel-group-says-13423455: You must `download()` an article first!
+2025-09-02 21:45:08,343 - modules.newsscraper - WARNING - Article extraction failed for https://www.bbc.com/news/articles/c5ylyd9lkkqo?at_medium=RSS&at_campaign=rss: You must `download()` an article first!
+2025-09-02 21:45:30,796 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-02 21:45:30,797 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-02 21:45:30,797 - modules.summarizer - INFO - Using device: auto
+2025-09-02 21:45:30,797 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-02 21:45:30,797 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-02 21:45:30,797 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-02 21:45:30,798 - modules.ttsengine - INFO - Output format: mp3
+2025-09-02 21:45:30,798 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-02 21:45:30,801 - modules.webserver - INFO - Web server initialized
+2025-09-02 21:45:30,801 - __main__ - INFO - Starting news processing cycle...
+2025-09-02 21:45:30,801 - __main__ - INFO - Scraping news articles...
+2025-09-02 21:45:30,801 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-02 21:45:30,802 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-02 21:45:34,280 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-02 21:45:34,659 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-02 21:45:34,659 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-02 21:45:34,659 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-02 21:45:34,659 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-02 21:45:34,660 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-02 21:45:34,686 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-02 21:45:34,686 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-02 21:45:34,686 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-02 21:45:34,687 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-02 21:45:34,764 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-02 21:45:38,029 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-02 21:45:50,300 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-trump-040223/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-trump-040223/ on URL https://www.cnn.com/collections/intl-trump-040223/
+2025-09-02 21:45:50,300 - modules.newsscraper - WARNING - Insufficient content for article: What to know about the Trump indictment on the eve of his court appearance
+2025-09-02 21:46:12,600 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-ukraine-030423/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-ukraine-030423/ on URL https://www.cnn.com/collections/intl-ukraine-030423/
+2025-09-02 21:46:12,600 - modules.newsscraper - WARNING - Insufficient content for article: Wall Street Journal reporter Evan Gershkovich appeals against arrest, Russian state media says
+2025-09-02 21:46:33,857 - modules.newsscraper - INFO - Successfully scraped 10 articles from https://feeds.npr.org/1001/rss.xml
+2025-09-02 21:46:37,100 - modules.newsscraper - INFO - Successfully scraped 7 articles from https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-02 21:47:25,995 - modules.newsscraper - INFO - Successfully scraped 16 articles from http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-02 21:48:26,887 - modules.newsscraper - INFO - Successfully scraped 4 articles from http://rss.cnn.com/rss/edition.rss
+2025-09-02 21:48:39,700 - modules.newsscraper - INFO - Successfully scraped 29 articles from https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-02 21:48:39,700 - __main__ - ERROR - Error in news processing cycle: can't compare offset-naive and offset-aware datetimes
+2025-09-02 21:48:39,700 - __main__ - ERROR - Application error: can't compare offset-naive and offset-aware datetimes
+2025-09-03 00:36:08,994 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-03 00:36:08,994 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-03 00:36:08,994 - modules.summarizer - INFO - Using device: auto
+2025-09-03 00:36:08,995 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-03 00:36:08,995 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-03 00:36:08,995 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-03 00:36:08,995 - modules.ttsengine - INFO - Output format: mp3
+2025-09-03 00:36:08,996 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-03 00:36:08,999 - modules.webserver - INFO - Web server initialized
+2025-09-03 00:36:08,999 - __main__ - INFO - Starting news processing cycle...
+2025-09-03 00:36:09,000 - __main__ - INFO - Scraping news articles...
+2025-09-03 00:36:09,000 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-03 00:36:09,000 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-03 00:36:11,968 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-03 00:36:12,291 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-03 00:36:12,291 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-03 00:36:12,291 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-03 00:36:12,292 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-03 00:36:12,292 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-03 00:36:12,318 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-03 00:36:12,318 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-03 00:36:12,318 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-03 00:36:12,318 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-03 00:36:12,403 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-03 00:36:16,907 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-03 00:36:23,892 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-trump-040223/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-trump-040223/ on URL https://www.cnn.com/collections/intl-trump-040223/
+2025-09-03 00:36:23,892 - modules.newsscraper - WARNING - Insufficient content for article: What to know about the Trump indictment on the eve of his court appearance
+2025-09-03 00:36:44,018 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-ukraine-030423/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-ukraine-030423/ on URL https://www.cnn.com/collections/intl-ukraine-030423/
+2025-09-03 00:36:44,018 - modules.newsscraper - WARNING - Insufficient content for article: Wall Street Journal reporter Evan Gershkovich appeals against arrest, Russian state media says
+2025-09-03 00:37:03,542 - modules.newsscraper - INFO - Successfully scraped 10 articles from https://feeds.npr.org/1001/rss.xml
+2025-09-03 00:37:04,417 - modules.newsscraper - INFO - Successfully scraped 6 articles from https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-03 00:37:46,908 - modules.newsscraper - INFO - Successfully scraped 13 articles from http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-03 00:38:51,568 - modules.newsscraper - INFO - Successfully scraped 4 articles from http://rss.cnn.com/rss/edition.rss
+2025-09-03 00:39:01,761 - modules.newsscraper - INFO - Successfully scraped 31 articles from https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-03 00:39:01,761 - __main__ - ERROR - Error in news processing cycle: can't compare offset-naive and offset-aware datetimes
+2025-09-03 00:39:01,762 - __main__ - ERROR - Application error: can't compare offset-naive and offset-aware datetimes
+2025-09-03 00:40:14,859 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-03 00:40:14,859 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-03 00:40:14,859 - modules.summarizer - INFO - Using device: auto
+2025-09-03 00:40:14,860 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-03 00:40:14,860 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-03 00:40:14,860 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-03 00:40:14,860 - modules.ttsengine - INFO - Output format: mp3
+2025-09-03 00:40:14,860 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-03 00:40:14,863 - modules.webserver - INFO - Web server initialized
+2025-09-03 00:40:14,863 - __main__ - INFO - Starting news processing cycle...
+2025-09-03 00:40:14,864 - __main__ - INFO - Scraping news articles...
+2025-09-03 00:40:14,864 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-03 00:40:14,864 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-03 00:40:17,741 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-03 00:40:18,059 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-03 00:40:18,060 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-03 00:40:18,060 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-03 00:40:18,060 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-03 00:40:18,060 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-03 00:40:18,085 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-03 00:40:18,086 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-03 00:40:18,086 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-03 00:40:18,086 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-03 00:40:18,174 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-03 00:40:18,255 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-03 00:40:29,380 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-trump-040223/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-trump-040223/ on URL https://www.cnn.com/collections/intl-trump-040223/
+2025-09-03 00:40:29,380 - modules.newsscraper - WARNING - Insufficient content for article: What to know about the Trump indictment on the eve of his court appearance
+2025-09-03 00:40:46,314 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-ukraine-030423/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-ukraine-030423/ on URL https://www.cnn.com/collections/intl-ukraine-030423/
+2025-09-03 00:40:46,315 - modules.newsscraper - WARNING - Insufficient content for article: Wall Street Journal reporter Evan Gershkovich appeals against arrest, Russian state media says
+2025-09-03 00:41:00,199 - modules.newsscraper - INFO - Successfully scraped 6 articles from https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-03 00:41:01,708 - modules.newsscraper - INFO - Successfully scraped 10 articles from https://feeds.npr.org/1001/rss.xml
+2025-09-03 00:41:25,415 - modules.newsscraper - INFO - Successfully scraped 13 articles from http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-03 00:42:32,574 - modules.newsscraper - INFO - Successfully scraped 4 articles from http://rss.cnn.com/rss/edition.rss
+2025-09-03 00:42:44,314 - modules.newsscraper - INFO - Successfully scraped 31 articles from https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-03 00:42:44,314 - modules.newsscraper - INFO - Total articles scraped: 64
+2025-09-03 00:42:44,314 - __main__ - INFO - Scraped 64 articles
+2025-09-03 00:42:44,315 - __main__ - INFO - Summarizing articles...
+2025-09-03 00:42:57,971 - __main__ - INFO - Summarized: North Korea's Kim arrives in Beijing with daughter...
+2025-09-03 00:42:57,999 - modules.summarizer - ERROR - Chunk summarization failed: index out of range in self
+2025-09-03 00:42:57,999 - __main__ - INFO - Summarized: Strong aftershock hits Afghanistan after quake kil...
+2025-09-03 00:43:08,055 - __main__ - INFO - Summarized: Thousands of Israeli reservists report for duty ah...
+2025-09-03 00:43:15,718 - __main__ - INFO - Summarized: Burkina Faso's parliament votes to outlaw homosexu...
+2025-09-03 00:43:24,368 - __main__ - INFO - Summarized: Trump's use of National Guard in Los Angeles was i...
+2025-09-03 00:43:34,161 - __main__ - INFO - Summarized: Chloe Malle to become top editor at American Vogue...
+2025-09-03 00:43:41,280 - __main__ - INFO - Summarized: Germany's far-right AfD suffers series of candidat...
+2025-09-03 00:43:49,348 - __main__ - INFO - Summarized: Hundreds killed in Sudan landslide, UN  says...
+2025-09-03 00:44:00,528 - __main__ - INFO - Summarized: Russia's Putin hails 'unprecedented' ties with Chi...
+2025-09-03 00:44:09,713 - __main__ - INFO - Summarized: Eight-hour traffic jams in Delhi suburb as rains w...
+2025-09-03 00:44:16,238 - __main__ - INFO - Summarized: Gérard Depardieu to face trial over rape and sexua...
+2025-09-03 00:44:16,248 - modules.summarizer - ERROR - Chunk summarization failed: index out of range in self
+2025-09-03 00:44:16,248 - __main__ - INFO - Summarized: Beijing tightens control ahead of Xi's big moment ...
+2025-09-03 00:44:21,169 - __main__ - INFO - Summarized: Afghan quake victims buried on mountain top as aft...
+2025-09-03 00:44:28,140 - __main__ - INFO - Summarized: Trump pleads not guilty to 34 felony counts...
+2025-09-03 00:44:28,140 - modules.summarizer - WARNING - Text too short for meaningful summarization
+2025-09-03 00:44:28,159 - __main__ - INFO - Summarized: READ: Trump indictment related to hush money payme...
+2025-09-03 00:44:35,976 - __main__ - INFO - Summarized: Russian authorities detain suspect over St. Peters...
+2025-09-03 00:45:09,934 - __main__ - INFO - Summarized: Hundreds of millions at risk from Chinese shopping...
+2025-09-03 00:45:27,182 - __main__ - INFO - Summarized: Tick tock: Congress has 14 legislative days to sto...
+2025-09-03 00:45:46,118 - __main__ - INFO - Summarized: How rural hospitals are banding together to surviv...
+2025-09-03 00:45:54,674 - __main__ - INFO - Summarized: Vogue promotes Chloe Malle to top editor spot...
+2025-09-03 00:46:03,556 - __main__ - INFO - Summarized: As many as 1,000 killed in Sudan landslide...
+2025-09-03 00:46:09,871 - __main__ - INFO - Summarized: A California judge rules that Trump's deployment o...
+2025-09-03 00:46:29,052 - __main__ - INFO - Summarized: These scientists found Alzheimer's in their genes....
+2025-09-03 00:46:40,592 - __main__ - INFO - Summarized: Dozens of scientists find errors in a new Energy D...
+2025-09-03 00:46:40,599 - modules.summarizer - ERROR - Chunk summarization failed: index out of range in self
+2025-09-03 00:46:40,599 - __main__ - INFO - Summarized: Kraft Heinz is splitting up, separating hot dogs f...
+2025-09-03 00:46:57,916 - __main__ - INFO - Summarized: Congress returns to Washington. And, Brazil's ex-p...
+2025-09-03 00:47:14,478 - __main__ - INFO - Summarized: Releasing Epstein files can 'bring the country tog...
+2025-09-03 00:47:20,423 - __main__ - INFO - Summarized: After Deadly Earthquake in Afghanistan, Emergency ...
+2025-09-03 00:47:26,192 - __main__ - INFO - Summarized: Putin and Xi Invoke Wartime Unity as They Hail Tie...
+2025-09-03 00:47:32,198 - __main__ - INFO - Summarized: How Protests, Tear Gas and Looting Roiled Indonesi...
+2025-09-03 00:47:38,440 - __main__ - INFO - Summarized: How Jair Bolsonaro Tried, and Failed, to Stage a C...
+2025-09-03 00:47:44,388 - __main__ - INFO - Summarized: Ukraine Pursues a Weapons Buildup More Potent Than...
+2025-09-03 00:47:51,073 - __main__ - INFO - Summarized: Landslide Kills Hundreds in Sudan...
+2025-09-03 00:47:57,196 - __main__ - INFO - Summarized: First War, Then Floods Drive Pakistani Families Fr...
+2025-09-03 00:48:04,387 - __main__ - INFO - Summarized: Netanyahu Faces High-Level Opposition to His Stanc...
+2025-09-03 00:48:10,741 - __main__ - INFO - Summarized: Kim Jong-un Heads to Beijing by Train...
+2025-09-03 00:48:16,048 - __main__ - INFO - Summarized: Maduro Says War With Venezuela Would Stain Trump’s...
+2025-09-03 00:48:22,820 - __main__ - INFO - Summarized: Belgium to Recognize Palestinian State, Joining Pr...
+2025-09-03 00:48:28,515 - __main__ - INFO - Summarized: Jair Bolsonaro, Charged With Plotting a Coup, Is N...
+2025-09-03 00:48:35,415 - __main__ - INFO - Summarized: Gérard Depardieu Is Ordered to Stand Trial Over Ra...
+2025-09-03 00:48:43,022 - __main__ - INFO - Summarized: A C.E.O. Stirred Anger at the U.S. Open. Another M...
+2025-09-03 00:48:50,458 - __main__ - INFO - Summarized: Rubio Flies to Mexico for Security Talks Amid Trum...
+2025-09-03 00:48:56,810 - __main__ - INFO - Summarized: Poor Amazon Rains Linked to Brazil Deforestation...
+2025-09-03 00:49:03,157 - __main__ - INFO - Summarized: Scientists Denounce Trump Administration’s Climate...
+2025-09-03 00:49:11,379 - __main__ - INFO - Summarized: What to Know About Jair Bolsonaro’s Coup Plot Tria...
+2025-09-03 00:49:16,793 - __main__ - INFO - Summarized: Cue the Sun: This Lab Recreates Hot, Sweaty Days t...
+2025-09-03 00:49:23,733 - __main__ - INFO - Summarized: A Move to the U.S. to Avoid Tariffs? There Are Tra...
+2025-09-03 00:49:31,327 - __main__ - INFO - Summarized: A World Reshaped by A.I. Needs Museums More Than E...
+2025-09-03 00:49:38,261 - __main__ - INFO - Summarized: An Earthquake Killed Hundreds in Afghanistan...
+2025-09-03 00:49:45,773 - __main__ - INFO - Summarized: Xi’s Parade to Showcase China’s Military Might and...
+2025-09-03 00:49:52,126 - __main__ - INFO - Summarized: Joe Bugner, 75, British Boxing Champ Who Slugged I...
+2025-09-03 00:49:58,678 - __main__ - INFO - Summarized: Putin Finds a Growing Embrace on the Global Stage...
+2025-09-03 00:50:04,747 - __main__ - INFO - Summarized: What to Know About the Earthquake in Afghanistan...
+2025-09-03 00:50:11,110 - __main__ - INFO - Summarized: Xi, Putin and Modi Try to Signal Unity at China Su...
+2025-09-03 00:50:18,076 - __main__ - INFO - Summarized: Why the Graffiti Artist Fonki Finds Inspiration in...
+2025-09-03 00:50:23,375 - __main__ - INFO - Summarized: California’s High Potency Cannabis is Fueling a ‘C...
+2025-09-03 00:50:30,355 - __main__ - INFO - Summarized: Punjab Floods Devastate Pakistan’s Breadbasket...
+2025-09-03 00:50:38,025 - __main__ - INFO - Summarized: A City Reinvented: Paris Is Now Greater Paris...
+2025-09-03 00:50:38,032 - modules.summarizer - ERROR - Chunk summarization failed: index out of range in self
+2025-09-03 00:50:38,032 - __main__ - INFO - Summarized: The questions raised by alleged GPS jamming of EU ...
+2025-09-03 00:50:44,451 - __main__ - INFO - Summarized: French actor Gerard Depardieu to face trial over a...
+2025-09-03 00:55:35,098 - modules.newsscraper - INFO - Initialized NewsScraper with 7 feeds
+2025-09-03 00:55:35,098 - modules.summarizer - INFO - Initialized NewsSummarizer with model: facebook/bart-large-cnn
+2025-09-03 00:55:35,098 - modules.summarizer - INFO - Using device: auto
+2025-09-03 00:55:35,098 - modules.translator - INFO - Initialized NewsTranslator with service: googletrans
+2025-09-03 00:55:35,099 - modules.translator - INFO - Target languages: ['hi', 'fr', 'de', 'es']
+2025-09-03 00:55:35,099 - modules.ttsengine - INFO - Initialized TTSEngine with service: gtts
+2025-09-03 00:55:35,099 - modules.ttsengine - INFO - Output format: mp3
+2025-09-03 00:55:35,099 - modules.ttsengine - INFO - Output directory: output/audio
+2025-09-03 00:55:35,103 - modules.webserver - INFO - Web server initialized
+2025-09-03 00:55:35,103 - __main__ - INFO - Starting news processing cycle...
+2025-09-03 00:55:35,103 - __main__ - INFO - Scraping news articles...
+2025-09-03 00:55:35,103 - modules.newsscraper - INFO - Starting to scrape 7 RSS feeds
+2025-09-03 00:55:35,104 - modules.summarizer - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-09-03 00:55:38,090 - modules.summarizer - INFO - Summarization model loaded successfully
+2025-09-03 00:55:38,433 - modules.translator - INFO - Google Translator initialized successfully
+2025-09-03 00:55:38,434 - modules.ttsengine - INFO - gTTS service initialized
+2025-09-03 00:55:38,434 - modules.newsscraper - INFO - Scraping RSS feed: http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-03 00:55:38,434 - modules.newsscraper - INFO - Scraping RSS feed: http://rss.cnn.com/rss/edition.rss
+2025-09-03 00:55:38,434 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.npr.org/1001/rss.xml
+2025-09-03 00:55:38,461 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.reuters.com/reuters/topNews
+2025-09-03 00:55:38,462 - modules.newsscraper - INFO - Scraping RSS feed: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-03 00:55:38,462 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.washingtonpost.com/rss/world
+2025-09-03 00:55:38,462 - modules.newsscraper - INFO - Scraping RSS feed: https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-03 00:55:38,507 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.reuters.com/reuters/topNews: Cannot connect to host feeds.reuters.com:443 ssl:default [getaddrinfo failed]
+2025-09-03 00:55:38,595 - modules.newsscraper - ERROR - Error scraping RSS feed https://feeds.washingtonpost.com/rss/world: Cannot connect to host feeds.washingtonpost.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]
+2025-09-03 00:55:53,091 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-trump-040223/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-trump-040223/ on URL https://www.cnn.com/collections/intl-trump-040223/
+2025-09-03 00:55:53,091 - modules.newsscraper - WARNING - Insufficient content for article: What to know about the Trump indictment on the eve of his court appearance
+2025-09-03 00:56:14,806 - modules.newsscraper - WARNING - Article extraction failed for https://www.cnn.com/collections/intl-ukraine-030423/: Article `download()` failed with 404 Client Error: Not Found for url: https://www.cnn.com/collections/intl-ukraine-030423/ on URL https://www.cnn.com/collections/intl-ukraine-030423/
+2025-09-03 00:56:14,807 - modules.newsscraper - WARNING - Insufficient content for article: Wall Street Journal reporter Evan Gershkovich appeals against arrest, Russian state media says
+2025-09-03 00:56:29,515 - modules.newsscraper - INFO - Successfully scraped 10 articles from https://feeds.npr.org/1001/rss.xml
+2025-09-03 00:56:29,515 - modules.newsscraper - INFO - Successfully scraped 6 articles from https://feeds.skynews.com/feeds/rss/world.xml
+2025-09-03 00:57:01,822 - modules.newsscraper - INFO - Successfully scraped 13 articles from http://feeds.bbci.co.uk/news/world/rss.xml
+2025-09-03 00:57:57,071 - modules.newsscraper - INFO - Successfully scraped 4 articles from http://rss.cnn.com/rss/edition.rss
+2025-09-03 00:58:09,637 - modules.newsscraper - INFO - Successfully scraped 31 articles from https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+2025-09-03 00:58:09,637 - modules.newsscraper - INFO - Total articles scraped: 64
+2025-09-03 00:58:09,637 - __main__ - INFO - Scraped 64 articles
+2025-09-03 00:58:09,638 - __main__ - INFO - Summarizing articles...
+2025-09-03 00:58:23,212 - __main__ - INFO - Summarized: North Korea's Kim arrives in Beijing with daughter...
+2025-09-03 00:58:23,240 - modules.summarizer - ERROR - Chunk summarization failed: index out of range in self
+2025-09-03 00:58:23,240 - __main__ - INFO - Summarized: Strong aftershock hits Afghanistan after quake kil...
+2025-09-03 00:58:32,552 - __main__ - INFO - Summarized: Thousands of Israeli reservists report for duty ah...
+2025-09-03 00:58:39,481 - __main__ - INFO - Summarized: Burkina Faso's parliament votes to outlaw homosexu...
+2025-09-03 00:58:47,896 - __main__ - INFO - Summarized: Trump's use of National Guard in Los Angeles was i...
+2025-09-03 00:58:47,896 - __main__ - INFO - Translating summaries...
+2025-09-03 00:58:47,898 - modules.translator - INFO - Translating summary to 4 languages
+2025-09-03 00:58:49,124 - modules.translator - INFO - Successfully translated to Hindi (hi)
+2025-09-03 00:58:50,348 - modules.translator - INFO - Successfully translated to French (fr)
+2025-09-03 00:58:51,410 - modules.translator - INFO - Successfully translated to German (de)
+2025-09-03 00:58:52,530 - modules.translator - INFO - Successfully translated to Spanish (es)
+2025-09-03 00:58:52,531 - __main__ - INFO - Translated: North Korea's Kim arrives in Beijing with daughter...
+2025-09-03 00:58:52,531 - modules.translator - INFO - Translating summary to 4 languages
+2025-09-03 00:58:52,657 - modules.translator - ERROR - Google Translate error: the JSON object must be str, bytes or bytearray, not NoneType
+2025-09-03 00:58:52,657 - modules.translator - WARNING - Translation failed for language: hi
+2025-09-03 00:58:52,657 - modules.translator - WARNING - Failed to translate to hi
+2025-09-03 00:58:52,774 - modules.translator - ERROR - Google Translate error: the JSON object must be str, bytes or bytearray, not NoneType
+2025-09-03 00:58:52,774 - modules.translator - WARNING - Translation failed for language: fr
+2025-09-03 00:58:52,774 - modules.translator - WARNING - Failed to translate to fr
+2025-09-03 00:58:52,888 - modules.translator - ERROR - Google Translate error: the JSON object must be str, bytes or bytearray, not NoneType
+2025-09-03 00:58:52,889 - modules.translator - WARNING - Translation failed for language: de
+2025-09-03 00:58:52,889 - modules.translator - WARNING - Failed to translate to de
+2025-09-03 00:58:53,008 - modules.translator - ERROR - Google Translate error: the JSON object must be str, bytes or bytearray, not NoneType
+2025-09-03 00:58:53,008 - modules.translator - WARNING - Translation failed for language: es
+2025-09-03 00:58:53,008 - modules.translator - WARNING - Failed to translate to es
+2025-09-03 00:58:53,008 - __main__ - INFO - Translated: Strong aftershock hits Afghanistan after quake kil...
+2025-09-03 00:58:53,008 - modules.translator - INFO - Translating summary to 4 languages
+2025-09-03 00:58:53,902 - modules.translator - INFO - Successfully translated to Hindi (hi)
+2025-09-03 00:58:54,592 - modules.translator - INFO - Successfully translated to French (fr)
+2025-09-03 00:58:56,311 - modules.translator - INFO - Successfully translated to German (de)
+2025-09-03 00:58:57,111 - modules.translator - INFO - Successfully translated to Spanish (es)
+2025-09-03 00:58:57,112 - __main__ - INFO - Translated: Thousands of Israeli reservists report for duty ah...
+2025-09-03 00:58:57,112 - modules.translator - INFO - Translating summary to 4 languages
+2025-09-03 00:58:58,043 - modules.translator - INFO - Successfully translated to Hindi (hi)
+2025-09-03 00:58:59,165 - modules.translator - INFO - Successfully translated to French (fr)
+2025-09-03 00:59:00,630 - modules.translator - INFO - Successfully translated to German (de)
+2025-09-03 00:59:01,821 - modules.translator - INFO - Successfully translated to Spanish (es)
+2025-09-03 00:59:01,821 - __main__ - INFO - Translated: Burkina Faso's parliament votes to outlaw homosexu...
+2025-09-03 00:59:01,821 - modules.translator - INFO - Translating summary to 4 languages
+2025-09-03 00:59:03,520 - modules.translator - INFO - Successfully translated to Hindi (hi)
+2025-09-03 00:59:05,215 - modules.translator - INFO - Successfully translated to French (fr)
+2025-09-03 00:59:06,810 - modules.translator - INFO - Successfully translated to German (de)
+2025-09-03 00:59:08,727 - modules.translator - INFO - Successfully translated to Spanish (es)
+2025-09-03 00:59:08,727 - __main__ - INFO - Translated: Trump's use of National Guard in Los Angeles was i...
+2025-09-03 00:59:08,727 - __main__ - INFO - Converting to speech...
+2025-09-03 00:59:08,727 - modules.ttsengine - INFO - Generating audio for: North Korea's Kim arrives in Beijing with daughter...
+2025-09-03 00:59:10,570 - modules.ttsengine - INFO - Successfully generated audio: output/audio\North_Koreas_Kim_arrives_in_Beijing_with_daughter__en_20250903_005908.mp3
+2025-09-03 00:59:12,536 - modules.ttsengine - INFO - Successfully generated audio: output/audio\North_Koreas_Kim_arrives_in_Beijing_with_daughter__hi_20250903_005910.mp3
+2025-09-03 00:59:12,536 - modules.ttsengine - INFO - Generated hi audio for: North Korea's Kim arrives in B...
+2025-09-03 00:59:14,481 - modules.ttsengine - INFO - Successfully generated audio: output/audio\North_Koreas_Kim_arrives_in_Beijing_with_daughter__fr_20250903_005912.mp3
+2025-09-03 00:59:14,481 - modules.ttsengine - INFO - Generated fr audio for: North Korea's Kim arrives in B...
+2025-09-03 00:59:16,744 - modules.ttsengine - INFO - Successfully generated audio: output/audio\North_Koreas_Kim_arrives_in_Beijing_with_daughter__de_20250903_005914.mp3
+2025-09-03 00:59:16,744 - modules.ttsengine - INFO - Generated de audio for: North Korea's Kim arrives in B...
+2025-09-03 00:59:18,703 - modules.ttsengine - INFO - Successfully generated audio: output/audio\North_Koreas_Kim_arrives_in_Beijing_with_daughter__es_20250903_005916.mp3
+2025-09-03 00:59:18,704 - modules.ttsengine - INFO - Generated es audio for: North Korea's Kim arrives in B...
+2025-09-03 00:59:18,704 - modules.ttsengine - INFO - Generated 5 audio files for: North Korea's Kim arrives in B...
+2025-09-03 00:59:18,704 - __main__ - INFO - Generated audio for: North Korea's Kim arrives in Beijing with daughter...
+2025-09-03 00:59:18,704 - modules.ttsengine - INFO - Generating audio for: Strong aftershock hits Afghanistan after quake kil...
+2025-09-03 00:59:18,704 - modules.ttsengine - ERROR - gTTS synthesis failed: No text to speak
+2025-09-03 00:59:18,704 - modules.ttsengine - ERROR - Failed to generate audio for language: en
+2025-09-03 00:59:18,705 - modules.ttsengine - INFO - Generated 0 audio files for: Strong aftershock hits Afghani...
+2025-09-03 00:59:18,705 - __main__ - INFO - Generated audio for: Strong aftershock hits Afghanistan after quake kil...
+2025-09-03 00:59:18,705 - modules.ttsengine - INFO - Generating audio for: Thousands of Israeli reservists report for duty ah...
+2025-09-03 00:59:20,132 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Thousands_of_Israeli_reservists_report_for_duty_ah_en_20250903_005918.mp3
+2025-09-03 00:59:21,541 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Thousands_of_Israeli_reservists_report_for_duty_ah_hi_20250903_005920.mp3
+2025-09-03 00:59:21,541 - modules.ttsengine - INFO - Generated hi audio for: Thousands of Israeli reservist...
+2025-09-03 00:59:23,283 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Thousands_of_Israeli_reservists_report_for_duty_ah_fr_20250903_005921.mp3
+2025-09-03 00:59:23,283 - modules.ttsengine - INFO - Generated fr audio for: Thousands of Israeli reservist...
+2025-09-03 00:59:24,737 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Thousands_of_Israeli_reservists_report_for_duty_ah_de_20250903_005923.mp3
+2025-09-03 00:59:24,737 - modules.ttsengine - INFO - Generated de audio for: Thousands of Israeli reservist...
+2025-09-03 00:59:26,540 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Thousands_of_Israeli_reservists_report_for_duty_ah_es_20250903_005924.mp3
+2025-09-03 00:59:26,540 - modules.ttsengine - INFO - Generated es audio for: Thousands of Israeli reservist...
+2025-09-03 00:59:26,541 - modules.ttsengine - INFO - Generated 5 audio files for: Thousands of Israeli reservist...
+2025-09-03 00:59:26,541 - __main__ - INFO - Generated audio for: Thousands of Israeli reservists report for duty ah...
+2025-09-03 00:59:26,541 - modules.ttsengine - INFO - Generating audio for: Burkina Faso's parliament votes to outlaw homosexu...
+2025-09-03 00:59:27,835 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Burkina_Fasos_parliament_votes_to_outlaw_homosexua_en_20250903_005926.mp3
+2025-09-03 00:59:29,223 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Burkina_Fasos_parliament_votes_to_outlaw_homosexua_hi_20250903_005927.mp3
+2025-09-03 00:59:29,223 - modules.ttsengine - INFO - Generated hi audio for: Burkina Faso's parliament vote...
+2025-09-03 00:59:30,458 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Burkina_Fasos_parliament_votes_to_outlaw_homosexua_fr_20250903_005929.mp3
+2025-09-03 00:59:30,458 - modules.ttsengine - INFO - Generated fr audio for: Burkina Faso's parliament vote...
+2025-09-03 00:59:32,432 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Burkina_Fasos_parliament_votes_to_outlaw_homosexua_de_20250903_005930.mp3
+2025-09-03 00:59:32,432 - modules.ttsengine - INFO - Generated de audio for: Burkina Faso's parliament vote...
+2025-09-03 00:59:33,942 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Burkina_Fasos_parliament_votes_to_outlaw_homosexua_es_20250903_005932.mp3
+2025-09-03 00:59:33,942 - modules.ttsengine - INFO - Generated es audio for: Burkina Faso's parliament vote...
+2025-09-03 00:59:33,942 - modules.ttsengine - INFO - Generated 5 audio files for: Burkina Faso's parliament vote...
+2025-09-03 00:59:33,942 - __main__ - INFO - Generated audio for: Burkina Faso's parliament votes to outlaw homosexu...
+2025-09-03 00:59:33,942 - modules.ttsengine - INFO - Generating audio for: Trump's use of National Guard in Los Angeles was i...
+2025-09-03 00:59:35,381 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Trumps_use_of_National_Guard_in_Los_Angeles_was_il_en_20250903_005933.mp3
+2025-09-03 00:59:36,995 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Trumps_use_of_National_Guard_in_Los_Angeles_was_il_hi_20250903_005935.mp3
+2025-09-03 00:59:36,997 - modules.ttsengine - INFO - Generated hi audio for: Trump's use of National Guard ...
+2025-09-03 00:59:38,997 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Trumps_use_of_National_Guard_in_Los_Angeles_was_il_fr_20250903_005936.mp3
+2025-09-03 00:59:38,997 - modules.ttsengine - INFO - Generated fr audio for: Trump's use of National Guard ...
+2025-09-03 00:59:41,462 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Trumps_use_of_National_Guard_in_Los_Angeles_was_il_de_20250903_005938.mp3
+2025-09-03 00:59:41,463 - modules.ttsengine - INFO - Generated de audio for: Trump's use of National Guard ...
+2025-09-03 00:59:42,858 - modules.ttsengine - INFO - Successfully generated audio: output/audio\Trumps_use_of_National_Guard_in_Los_Angeles_was_il_es_20250903_005941.mp3
+2025-09-03 00:59:42,858 - modules.ttsengine - INFO - Generated es audio for: Trump's use of National Guard ...
+2025-09-03 00:59:42,859 - modules.ttsengine - INFO - Generated 5 audio files for: Trump's use of National Guard ...
+2025-09-03 00:59:42,859 - __main__ - INFO - Generated audio for: Trump's use of National Guard in Los Angeles was i...
+2025-09-03 00:59:42,859 - __main__ - ERROR - Failed to save summaries: Object of type datetime is not JSON serializable
+2025-09-03 00:59:42,860 - __main__ - INFO - News processing cycle completed. Generated 20 audio files.
